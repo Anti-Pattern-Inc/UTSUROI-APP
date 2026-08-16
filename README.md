@@ -7,7 +7,7 @@ UTSUROIデスクトップアプリの公式配布リポジトリです。
 
 ## ダウンロード
 
-[Releases](../../releases) から、お使いのOS向けの最新版をダウンロードしてください。
+[Releases](https://github.com/Anti-Pattern-Inc/UTSUROI-APP/releases) から、お使いのOS向けの最新版をダウンロードしてください。
 
 - macOS: DMG
 - Windows: インストーラー（EXE）
