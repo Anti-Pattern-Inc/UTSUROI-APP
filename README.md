@@ -7,10 +7,28 @@ UTSUROIデスクトップアプリの公式配布リポジトリです。
 
 ## ダウンロード
 
-[Releases](https://github.com/Anti-Pattern-Inc/UTSUROI-APP/releases) から、お使いのOS向けの最新版をダウンロードしてください。
+[Releases](https://github.com/Anti-Pattern-Inc/UTSUROI-APP/releases) から最新版をダウンロードしてください。
 
-- macOS: DMG
-- Windows: インストーラー（EXE）
-- Linux: AppImage
+現在公開しているのは、Intel MacとApple Silicon Macの両方に対応した署名なしのmacOS Universal版です。
+
+## macOSへのインストール・更新
+
+1. UTSUROIが起動中の場合は終了します。
+2. DMGを開き、`UTSUROI.app`を`Applications`へドラッグします。
+3. 旧バージョンがある場合は「置き換える」を選択します。
+
+アプリ本体を置き換えても、設定やログイン情報は保持されます。
+
+このアルファ版はApple Developer IDによる署名・公証を行っていません。初回起動でブロックされた場合は、一度起動を試したあと、**システム設定 → プライバシーとセキュリティ → このまま開く**から許可してください。会社などが管理するMacでは、管理ポリシーにより許可できない場合があります。
+
+新しいバージョンがある場合、アプリの設定画面からReleasesページを開けます。更新は新しいDMGをダウンロードし、同じ手順で置き換えてください。
+
+## ファイルの確認
+
+各Releaseには`SHA256SUMS-macOS.txt`を添付しています。DMGまたはZIPと同じフォルダで次を実行すると、ダウンロードしたファイルを確認できます。
+
+```sh
+shasum -a 256 -c SHA256SUMS-macOS.txt
+```
 
 このリポジトリは配布専用です。アプリケーションのソースコードは含まれていません。
