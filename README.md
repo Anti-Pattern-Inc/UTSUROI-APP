@@ -1,46 +1,24 @@
 # UTSUROI
 
-UTSUROIデスクトップアプリの公式配布リポジトリです。
+> [!IMPORTANT]
+> UTSUROI デスクトップアプリの提供は終了しました。新しいバージョンの配布と、アプリ内の更新はありません。
+> 後継は、ブラウザで使える個人用の画面「UTSUROI /my」です。
 
-> [!WARNING]
-> 現在はアルファ版です。予期しない不具合や仕様変更が発生する可能性があります。
+## 後継: UTSUROI /my
 
-## ダウンロード
+自分に関わるタスクだけを映す、スマホ向けの画面です。ブラウザで <https://utsuroi.nil0.io/my/> を開き、UTSUROI のアカウントでログインして使います。
+ブラウザのメニューの「ホーム画面に追加」（Chrome では「アプリをインストール」）から、アプリのように起動できます。
 
-[Releases](https://github.com/Anti-Pattern-Inc/UTSUROI-APP/releases) から最新版をダウンロードしてください。
+## これまでに配布したデスクトップアプリ
 
-現在公開しているのは、Intel MacとApple Silicon Macの両方に対応した署名なしのmacOS Universal版と、Linux x64 AppImage版です。
+過去のインストーラーは [Releases](https://github.com/Anti-Pattern-Inc/UTSUROI-APP/releases) にそのまま残しています。
+ただし、サポートと更新は終了しました。サーバー側の変更により、予告なく動かなくなることがあります。
+使うのをやめる場合は、アプリをアンインストールしてください。
 
-## macOSへのインストール・更新
+このリポジトリは配布専用で、アーカイブ済み（読み取り専用）です。アプリケーションのソースコードは含まれていません。
 
-1. UTSUROIが起動中の場合は終了します。
-2. DMGを開き、`UTSUROI.app`を`Applications`へドラッグします。
-3. 旧バージョンがある場合は「置き換える」を選択します。
+---
 
-アプリ本体を置き換えても、設定やログイン情報は保持されます。
-
-このアルファ版はApple Developer IDによる署名・公証を行っていません。初回起動でブロックされた場合は、一度起動を試したあと、**システム設定 → プライバシーとセキュリティ → このまま開く**から許可してください。会社などが管理するMacでは、管理ポリシーにより許可できない場合があります。
-
-新しいバージョンがある場合、アプリの設定画面からReleasesページを開けます。更新は新しいDMGをダウンロードし、同じ手順で置き換えてください。
-
-## Linuxへのインストール・更新
-
-AppImageをダウンロードし、実行権限を付けて起動します。
-
-```sh
-chmod +x UTSUROI-*.AppImage
-./UTSUROI-*.AppImage
-```
-
-Linux版はアプリ内の更新確認に対応しています。更新を適用できない環境では、新しいAppImageをダウンロードして古いファイルと置き換えてください。
-
-## ファイルの確認
-
-各ReleaseにはOS別のSHA-256ファイルを添付しています。ダウンロードしたアプリと同じフォルダで次を実行すると、ファイルを確認できます。
-
-```sh
-shasum -a 256 -c SHA256SUMS-macOS.txt
-sha256sum -c SHA256SUMS-Linux.txt
-```
-
-このリポジトリは配布専用です。アプリケーションのソースコードは含まれていません。
+The UTSUROI desktop app has been discontinued. No new versions or in-app updates will be published.
+Its successor is UTSUROI /my, a personal task view for the browser (<https://utsuroi.nil0.io/my/>).
+Previous installers remain on the Releases page for reference only, without support.
